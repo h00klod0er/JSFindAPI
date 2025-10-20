@@ -7,11 +7,13 @@
 
 ### api测试界面
 
-<img width="2538" height="1325" alt="image" src="https://github.com/user-attachments/assets/3f61dc96-d42f-4eba-83a9-89ec08e433f6" />
+<img width="2508" height="877" alt="image" src="https://github.com/user-attachments/assets/34b91115-fcfc-4a1f-83b5-90c13f3b43cd" />
+
 
 ### 配置界面
 
-<img width="1942" height="1244" alt="image" src="https://github.com/user-attachments/assets/681ab084-714e-4076-99f7-efe49f7e94dc" />
+<img width="1873" height="1180" alt="image" src="https://github.com/user-attachments/assets/66e182b5-610e-4fe2-a39a-408ad18d7775" />
+
 
 ## 使用
 
@@ -21,13 +23,14 @@
 
   可在配置中添加前置路由路径（每行一个），提取api测试访问时，自动在提取的api前加上该路径，例如，提取到/test，前置路由路径加了/jeecg，则api测试会访问/test和/jeecg/test
 
-  <img width="1340" height="1140" alt="image" src="https://github.com/user-attachments/assets/426ed2bd-04f5-49c9-9aff-02dd618c5f36" />
+<img width="1340" height="1140" alt="image" src="https://github.com/user-attachments/assets/426ed2bd-04f5-49c9-9aff-02dd618c5f36" />
 
 ### 一键发送到intruter功能
 
   站点列表选择站点，右键可一键发送到burp intruter页面，并且自动复制api路径到剪贴板，发送到intruter时，在payload页面点击粘贴即可食用。
   
-<img width="642" height="501" alt="image" src="https://github.com/user-attachments/assets/69a5e218-3431-4361-aa49-307679fc561a" />
+<img width="810" height="662" alt="image" src="https://github.com/user-attachments/assets/7247b9b0-571a-47db-aaff-973706d78759" />
+
 
 ### api列表使用
 
@@ -39,8 +42,17 @@
 
   搜索功能可对api路径，响应码等进行搜索过滤。方便找到你要的api和响应码
 
-<img width="2558" height="550" alt="image" src="https://github.com/user-attachments/assets/6776cbbc-809e-48ae-b253-2eb34cac8b74" />
-<img width="2468" height="606" alt="image" src="https://github.com/user-attachments/assets/90b40044-7a6f-42f8-a835-4c0260fe5ea5" />
+<img width="2097" height="692" alt="image" src="https://github.com/user-attachments/assets/a90f5142-323f-413f-b43e-62de8dec1f41" />
+
+<img width="2090" height="650" alt="image" src="https://github.com/user-attachments/assets/e5dbf862-4585-4b49-892f-0d240325242f" />
+
+### 一键过滤无效api
+
+  勾选此处可以一键过滤响应为前端页面的api接口，更方便查看有数据的api
+  勾选前：
+  <img width="2385" height="673" alt="image" src="https://github.com/user-attachments/assets/b6195980-d4be-411d-8000-a786bd2536fc" />
+  勾选后：
+  <img width="2429" height="584" alt="image" src="https://github.com/user-attachments/assets/097c0086-ee72-4814-ab87-8ced0275b438" />
 
 ## 🔍 工作原理
 
